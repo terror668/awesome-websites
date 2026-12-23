@@ -516,6 +516,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://www.systemrequirementslab.com](https://www.systemrequirementslab.com/cyri) : Discover the system requirements to play specific computer games.
 * [https://www.studyblue.com](https://www.studyblue.com/) : StudyBlue is the largest crowdsourced study library, with over 400 million flashcards, notes and study guides from students like you. Make and share study materials, search for recommended study content from classmates, track progress, set reminders, and create custom quizzes. Join 15 million students on StudyBlue to study better, together.
 * [https://screenshot.guru](https://screenshot.guru/) : Take beautiful, high-resolution screen captures of any website or tweet.
+* [https://spritesheetgen.com](https://spritesheetgen.com/sprite-sheet-cutter/) : Free browser tool that slices a sprite sheet PNG into separate frames and packs frames into a sprite sheet with TexturePacker JSON, everything processed client-side. :free:
 * [http://scr.im](http://scr.im/) : Share you email address online without worrying about spam.
 * [https://www.similarsites.com](https://www.similarsites.com/) : Discover sites similar to the ones you know and love.
 * [https://seatguru.com](https://seatguru.com/) : Consult this site before choosing a seat for your next flight.
